@@ -115,10 +115,6 @@ My work spans **enterprise customer experience, digital healthcare, cloud ML inf
 - Applied machine learning to **product discovery, ranking, recommendation, and e-commerce analytics**.
 - Connected **data preparation, experimentation, and model evaluation** with customer-facing product decisions.
 
-### 05 / [RomSoft](https://www.linkedin.com/company/romsoft-srl/) — Software Engineering Foundations
-
-- Developed a foundation in **application engineering, maintainable software design, debugging, and collaborative delivery**—principles I continue to apply to production AI platforms.
-
 ---
 
 ## How I Engineer Production AI
