@@ -1,20 +1,20 @@
 <!--
-  GitHub profile README for Sebastian Pavel
-  Publish as README.md in the public repository: sebi-p-ro/sebi-p-ro
+  GitHub profile README for Sebastian Darius
+  Publish as README.md in the public repository: sebi-d-ro/sebi-d-ro
 -->
 
 <div align="center">
 
 ### ENGINEERING INTELLIGENCE INTO REAL PRODUCTS
 
-# Sebastian Pavel
+# Sebastian Darius
 
 **Staff AI/ML Engineer &nbsp;·&nbsp; Agentic AI &nbsp;·&nbsp; Production ML**
 
 I design AI systems that are **useful in practice, measurable in production, and built to earn trust.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebastian-p-5491b2435)
-[![GitHub](https://img.shields.io/badge/GitHub-sebi--p--ro-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sebi-p-ro)
+[![GitHub](https://img.shields.io/badge/GitHub-sebi--p--ro-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sebi-d-ro)
 [![Email](https://img.shields.io/badge/Email-Let's_talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sebastiandev852@gmail.com)
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1500&color=4389D8&center=true&vCenter=true&width=780&height=50&lines=Agentic+AI+%E2%80%A2+Context+Engineering+%E2%80%A2+RAG;Machine+Learning+%E2%80%A2+MLOps+%E2%80%A2+LLMOps;Evaluation+%E2%80%A2+Observability+%E2%80%A2+Reliability" alt="Expertise in agentic AI, production machine learning, evaluation and observability" />
@@ -152,7 +152,7 @@ Particularly interested in:
 
 ### Let's build something worth relying on.
 
-[**LinkedIn**](https://www.linkedin.com/in/sebastian-p-5491b2435) &nbsp;·&nbsp; [**GitHub**](https://github.com/sebi-p-ro) &nbsp;·&nbsp; [**sebastiandev852@gmail.com**](mailto:sebastiandev852@gmail.com)
+[**LinkedIn**](https://www.linkedin.com/in/sebastian-p-5491b2435) &nbsp;·&nbsp; [**GitHub**](https://github.com/sebi-d-ro) &nbsp;·&nbsp; [**sebastiandev852@gmail.com**](mailto:sebastiandev852@gmail.com)
 
 <sub>Made for clarity, built for production.</sub>
 
